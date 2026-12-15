@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__founderos__whoami",
+      "mcp__founderos__report_status",
+      "mcp__founderos__read_handoff",
+      "mcp__founderos__write_handoff",
+      "mcp__founderos__get_approval"
+    ],
+    "ask": [
+      "mcp__founderos__request_approval"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "session_id": "6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f",
+  "transcript_path": "/home/dev/.claude/projects/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f.jsonl",
+  "cwd": "/home/dev/demo",
+  "hook_event_name": "StopFailure",
+  "error": "rate_limit",
+  "error_details": "429 Too Many Requests",
+  "last_assistant_message": "API Error: Rate limit reached"
+}

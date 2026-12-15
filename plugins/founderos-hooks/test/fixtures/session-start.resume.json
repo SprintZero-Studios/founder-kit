@@ -1,0 +1,12 @@
+{
+  "session_id": "6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f",
+  "transcript_path": "/home/dev/.claude/projects/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f.jsonl",
+  "cwd": "/home/dev/demo",
+  "scratchpad_dir": "/tmp/claude-0/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f/scratchpad",
+  "hook_event_name": "SessionStart",
+  "source": "resume",
+  "seconds_since_last_response": 8,
+  "context_tokens": 36420,
+  "prompt_cache_likely_expired": false,
+  "estimated_cache_write_usd": 0.1457
+}

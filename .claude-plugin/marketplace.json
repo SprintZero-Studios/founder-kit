@@ -1,0 +1,14 @@
+{
+  "name": "founder-kit",
+  "owner": {
+    "name": "SprintZero Studios"
+  },
+  "description": "Claude Code team kit: session reporting hooks, approval gates, handoffs and lane files.",
+  "plugins": [
+    {
+      "name": "founderos-hooks",
+      "source": "./plugins/founderos-hooks",
+      "description": "Reports Claude Code sessions, turns, handoffs and token totals to a Console server your team runs."
+    }
+  ]
+}

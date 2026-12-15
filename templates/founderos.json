@@ -1,0 +1,6 @@
+{
+  "lane": "web",
+  "by_branch": {
+    "api/*": "api"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "founderos-hooks",
+  "version": "0.5.3",
+  "description": "Reports Claude Code sessions, turns, handoffs and token totals to a Console.",
+  "author": { "name": "SprintZero Studios" },
+  "license": "MIT",
+  "userConfig": {
+    "console_url": {
+      "type": "string",
+      "title": "Console URL",
+      "required": false,
+      "default": "",
+      "description": "Base URL of your Console API. Empty = plugin does nothing. Local: http://localhost:3000"
+    },
+    "seat": {
+      "type": "number",
+      "title": "Seat",
+      "required": false,
+      "min": 1,
+      "max": 9,
+      "description": "Your seat number (1 to 9), as your team assigned it. Must match your API key."
+    },
+    "console_api_key": {
+      "type": "string",
+      "title": "Console API key",
+      "required": false,
+      "sensitive": true,
+      "description": "Your per-seat key (fos_…). Stored in the OS credential store. Get it from whoever runs your Console."
+    },
+    "default_lane": {
+      "type": "string",
+      "title": "Default lane",
+      "required": false,
+      "default": "",
+      "description": "Lane slug used when the repo has no .claude/founderos.json, or when its lane isn't yours."
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "session_id": "6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f",
+  "transcript_path": "/home/dev/.claude/projects/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f.jsonl",
+  "cwd": "/home/dev/demo",
+  "scratchpad_dir": "/tmp/claude-0/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f/scratchpad",
+  "prompt_id": "473f0b8c-c1a9-4167-b6a9-13630ed2f292",
+  "permission_mode": "default",
+  "hook_event_name": "UserPromptSubmit",
+  "prompt": "[scrubbed]"
+}

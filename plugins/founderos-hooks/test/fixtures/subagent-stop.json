@@ -1,0 +1,19 @@
+{
+  "session_id": "6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f",
+  "transcript_path": "/home/dev/.claude/projects/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f.jsonl",
+  "cwd": "/home/dev/demo",
+  "scratchpad_dir": "/tmp/claude-0/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f/scratchpad",
+  "prompt_id": "dd47d88c-aba7-4b49-b4cc-388e53263419",
+  "permission_mode": "default",
+  "agent_id": "a0c1855ae480a92d0",
+  "agent_type": "",
+  "effort": {
+    "level": "medium"
+  },
+  "hook_event_name": "SubagentStop",
+  "stop_hook_active": false,
+  "agent_transcript_path": "/home/dev/.claude/projects/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f/subagents/agent-a0c1855ae480a92d0.jsonl",
+  "last_assistant_message": "[scrubbed]",
+  "background_tasks": [],
+  "session_crons": []
+}

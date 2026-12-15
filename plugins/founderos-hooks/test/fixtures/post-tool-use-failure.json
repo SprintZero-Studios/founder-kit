@@ -1,0 +1,21 @@
+{
+  "session_id": "6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f",
+  "transcript_path": "/home/dev/.claude/projects/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f.jsonl",
+  "cwd": "/home/dev/demo",
+  "scratchpad_dir": "/tmp/claude-0/-home-dev-demo/6f1c2b0e-3d7a-4c59-9e21-8a4b5c6d7e8f/scratchpad",
+  "prompt_id": "c5c0f065-32fb-4629-b2ce-0ceb0f8a1778",
+  "permission_mode": "default",
+  "effort": {
+    "level": "medium"
+  },
+  "hook_event_name": "PostToolUseFailure",
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "[scrubbed]",
+    "description": "[scrubbed]"
+  },
+  "tool_use_id": "toolu_01XWYQxko6WPgotbw97SaWLe",
+  "error": "Exit code 1",
+  "is_interrupt": false,
+  "duration_ms": 35
+}

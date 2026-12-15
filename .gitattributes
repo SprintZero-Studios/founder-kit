@@ -1,0 +1,2 @@
+# LF everywhere, so hashes and the key scan see the same bytes on every machine.
+* text=auto eol=lf
